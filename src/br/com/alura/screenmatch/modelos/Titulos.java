@@ -46,7 +46,7 @@ public class Titulos {
         System.out.println("Nome do titulo: " + nome);
         System.out.println("Ano de lançamento: " + anoDeLancamento);
         System.out.println("Sinopse: " + sinopse);
-        System.out.println("Tempo de duaração de " + tempoDeDuracao + " minutos");
+        System.out.println("Tempo de duaração total de " + getTempoDeDuracao() + " minutos");
         if (incluidoNoPlano) {
             System.out.println("Esse filme está incluido no plano");
         }
@@ -54,4 +54,5 @@ public class Titulos {
             System.out.println("Esse filme não está incluido no plano");
         }
     }
+
 }

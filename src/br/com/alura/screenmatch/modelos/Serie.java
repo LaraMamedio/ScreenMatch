@@ -1,6 +1,6 @@
 package br.com.alura.screenmatch.modelos;
 
-public class Serie extends Titulos{
+public class Serie extends Titulos {
     private int temporadas;
     private int episodiosPorTemporada;
     private boolean ativo;

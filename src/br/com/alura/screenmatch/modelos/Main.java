@@ -1,9 +1,5 @@
 package br.com.alura.screenmatch.modelos;
 
-import br.com.alura.screenmatch.modelos.Titulos;
-import br.com.alura.screenmatch.modelos.Filme;
-import br.com.alura.screenmatch.modelos.Serie;
-
 public class Main {
     public static void main(String[] args) {
         Filme filme1 = new Filme();
@@ -22,6 +18,6 @@ public class Main {
         serie1.setEpisodiosPorTemporada(25);
         serie1.setMinutoPorEpisodio(30);
 
-
+        serie1.exibeFichaTecnica();
     }
 }
